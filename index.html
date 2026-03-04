@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Students Ki Awaaz Ceremony</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Cropper CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Logo -->
+  <img src="StudentsKiAwaaz_Logo.png" class="logo">
+
+  <h1 class="title">Award Ceremony Frame Generator</h1>
+
+  <!-- Form -->
+ <form id="form">
+  <input type="text" id="name" placeholder="Enter Full Name" required>
+
+  <select id="standard" required>
+    <option value="">Select Standard</option>
+    <option value="Std 10">Std 10</option>
+    <option value="Std 12 Science">Std 12 Science</option>
+    <option value="Std 12 Commerce">Std 12 Commerce</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <input type="text" id="desc" placeholder="One line achievement (Optional)">
+
+  <button type="submit" class="gold-btn">Next</button>
+</form>
+
+  <!-- Canvas -->
+  <canvas id="canvas" width="1080" height="1350"></canvas>
+
+  <!-- Buttons -->
+  <div class="action-buttons">
+    <button id="downloadBtn" class="gold-btn">Download</button>
+    <!-- <button id="shareBtn" class="gold-btn">Share</button> -->
+    <a id="whatsappBtn" class="gold-btn" target="_blank">WhatsApp</a>
+  </div>
+
+</div>
+
+<!-- Crop Modal -->
+<div id="cropModal" class="modal">
+  <div class="modal-content">
+    <h2>Upload & Adjust Photo</h2>
+    <input type="file" id="imageInput" accept="image/*">
+    <div class="crop-container">
+      <img id="cropImage">
+    </div>
+    <button id="cropDone" class="gold-btn">Done</button>
+  </div>
+</div>
+
+<!-- Cropper JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

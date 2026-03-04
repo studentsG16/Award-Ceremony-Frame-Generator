@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#000,#1a1a1a);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.logo {
+  width: 160px;
+  margin-top: 10px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  color: gold;
+  margin: 15px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: auto;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.gold-btn {
+  padding: 12px;
+  background: linear-gradient(45deg,#d4af37,#ffd700);
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gold-btn:hover {
+  transform: scale(1.05);
+}
+
+canvas {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+  display: none;
+}
+
+.action-buttons {
+  margin-top: 15px;
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+select {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+.modal-content {
+  background: #111;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.crop-container {
+  max-height: 300px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.crop-container img {
+  max-width: 100%;
+}
